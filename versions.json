@@ -1,8 +1,24 @@
 {
   "apps": {
-    "chitalka": {"versionCode": 41, "versionName": "1.40", "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"},
-    "chitalka-offline": {"versionCode": 24, "versionName": "1.23", "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"},
-    "kite-uchet": {"versionCode": 22, "versionName": "1.21", "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"},
-    "petli-fasada": {"versionCode": 103, "versionName": "1.03", "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"}
+    "chitalka": {
+      "versionCode": 42,
+      "versionName": "1.41",
+      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"
+    },
+    "chitalka-offline": {
+      "versionCode": 25,
+      "versionName": "1.24",
+      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"
+    },
+    "kite-uchet": {
+      "versionCode": 22,
+      "versionName": "1.21",
+      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"
+    },
+    "petli-fasada": {
+      "versionCode": 103,
+      "versionName": "1.03",
+      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"
+    }
   }
 }
