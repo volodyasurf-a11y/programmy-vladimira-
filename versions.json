@@ -1,24 +1,28 @@
 {
   "apps": {
     "chitalka": {
-      "versionCode": 42,
-      "versionName": "1.41",
-      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"
+      "versionCode": 43,
+      "versionName": "1.42",
+      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1EedINK2U6cw65j8iWuUqSvLeXbOdfz6H&export=download&confirm=t"
     },
     "chitalka-offline": {
-      "versionCode": 25,
-      "versionName": "1.24",
-      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"
+      "versionCode": 26,
+      "versionName": "1.25",
+      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1Z18Yraanwm_-4D4M1O90ukUic5t_UdOg&export=download&confirm=t"
     },
     "kite-uchet": {
-      "versionCode": 24,
-      "versionName": "1.23",
-      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"
+      "versionCode": 25,
+      "versionName": "1.24",
+      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1Kbc9Ks0eLJMwNaZUFTVuw8kXa8TeN-kI&export=download&confirm=t"
     },
     "petli-fasada": {
-      "versionCode": 103,
-      "versionName": "1.03",
-      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8"
+      "versionCode": 104,
+      "versionName": "1.04",
+      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1RzXlYtOjMq_l-UaJVWxT6kclHfbezdRI&export=download&confirm=t"
     }
   }
 }
