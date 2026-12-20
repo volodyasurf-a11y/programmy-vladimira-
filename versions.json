@@ -1,28 +1,28 @@
 {
   "apps": {
     "chitalka": {
-      "versionCode": 43,
-      "versionName": "1.42",
+      "versionCode": 44,
+      "versionName": "1.43",
       "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1EedINK2U6cw65j8iWuUqSvLeXbOdfz6H&export=download&confirm=t"
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1GCJCuLjL8Vy8Scp7z_wDH_HbH249A00Y&export=download&confirm=t"
     },
     "chitalka-offline": {
+      "versionCode": 27,
+      "versionName": "1.26",
+      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8",
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1rq06I5qNAuq95nVmttmSaM_TlYQG1Wqa&export=download&confirm=t"
+    },
+    "kite-uchet": {
       "versionCode": 26,
       "versionName": "1.25",
       "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1Z18Yraanwm_-4D4M1O90ukUic5t_UdOg&export=download&confirm=t"
-    },
-    "kite-uchet": {
-      "versionCode": 25,
-      "versionName": "1.24",
-      "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1Kbc9Ks0eLJMwNaZUFTVuw8kXa8TeN-kI&export=download&confirm=t"
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1wCwrP9cYVuCJFV3YbTacn3v0JQaTh2B1&export=download&confirm=t"
     },
     "petli-fasada": {
-      "versionCode": 104,
-      "versionName": "1.04",
+      "versionCode": 105,
+      "versionName": "1.05",
       "url": "https://muse.ai/s/programmy-vladimira-skachat-xbw6w3xwxlodc7/n3WPngYjNMORFNDDHjvfp1uE7dH7uTuZvHnZSUzCmJ8",
-      "apkUrl": "https://drive.usercontent.google.com/download?id=1RzXlYtOjMq_l-UaJVWxT6kclHfbezdRI&export=download&confirm=t"
+      "apkUrl": "https://drive.usercontent.google.com/download?id=1jTIe3513KNPTtW76XqoPvpA5Dbwy4TIV&export=download&confirm=t"
     }
   }
 }
