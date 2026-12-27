@@ -7,7 +7,7 @@
 - Читалка 1.43 — Chitalka143.apk
 - Читалка Offline 1.26 — ChitalkaOffline126.apk
 - Читалка Windows v1.11 — Chitalka-Windows11-v1.11.zip
-- Учёт кайт-школы 1.51 — KiteUchet-client-v1.51.apk
+- Учёт кайт-школы 1.57 — KiteUchet-client-v1.57.apk
 - Петли фасада 1.05, бесплатно — PetliFasada105.apk
 - Полет сознания 1.6, бесплатно — PoletSoznaniya106.apk
 - Бункер 1.1, бесплатно, устанавливать первым — Bunker101.apk
